@@ -4,7 +4,9 @@ A math puzzle game where you arrange numbers into equation templates to hit targ
 
 ## Play Now
 
-🎮 **[Play ARITHMIX](https://mynumbers.onrender.com/static/game.html)**
+🎮 **[Play ARITHMIX](https://mynumbers.onrender.com/static/game.html)** (the original)
+
+A version of ARITHMIX also runs on MIT Learn: [learn.mit.edu/games/arithmix](https://learn.mit.edu/games/arithmix)
 
 ## Features
 
